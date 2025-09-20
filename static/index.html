@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Customer Care Chatbot</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width:720px; margin:20px auto; background:#fafafa; }
+    #chat { border:1px solid #ddd; height:400px; overflow:auto; padding:10px; background:white; border-radius:8px; }
+    .msg { margin:8px 0; display:flex; flex-direction:column; }
+    .user { align-items:flex-end; }
+    .bot { align-items:flex-start; }
+    .bubble { padding:10px 14px; border-radius:16px; max-width:70%; box-shadow:0 1px 3px rgba(0,0,0,0.1); }
+    .user .bubble { background:#DCF8C6; }
+    .bot .bubble { background:#f1f0f0; }
+    .time { font-size:0.7em; color:#666; margin-top:2px; }
+    #quick { margin-top:8px; }
+    button.quick { margin-right:6px; padding:6px 10px; border:none; border-radius:8px; background:#e6e6e6; cursor:pointer; }
+    button.quick:hover { background:#ccc; }
+    #ticket { margin-top:10px; color:green; font-weight:bold; }
+    #inputBar { margin-top:8px; display:flex; gap:6px; }
+    #text { flex:1; padding:8px; border-radius:8px; border:1px solid #ccc; }
+    #sendBtn { padding:8px 14px; border:none; border-radius:8px; background:#4CAF50; color:white; cursor:pointer; }
+    #sendBtn:hover { background:#45a049; }
+    .loading { font-style:italic; color:#999; }
+  </style>
+</head>
+<body>
+  <h2>💬 Customer Care Chat</h2>
+  <div id="chat"></div>
+  </div>
+
+  <div id="inputBar">
+    <input id="text" placeholder="Type your message..." autofocus />
+    <button id="sendBtn" onclick="onSend()">Send</button>
+  </div>
+
+  <div id="ticket"></div>
+
+<script>
+const chat = document.getElementById('chat');
+const input = document.getElementById('text');
+
+function appendMessage(text, who='bot', isLoading=false) {
+  const div = document.createElement('div');
+  div.className = 'msg ' + (who==='user' ? 'user' : 'bot');
+
+  const b = document.createElement('span');
+  b.className = 'bubble' + (isLoading ? ' loading' : '');
+  b.textContent = text;
+  div.appendChild(b);
+
+  const t = document.createElement('span');
+  t.className = 'time';
+  t.textContent = new Date().toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
+  div.appendChild(t);
+
+  chat.appendChild(div);
+  chat.scrollTop = chat.scrollHeight;
+  return b; // return bubble so we can update loading text
+}
+
+async function sendText(text) {
+  appendMessage(text, 'user');
+  input.value = '';
+
+  const loadingBubble = appendMessage("...", 'bot', true);
+
+  const res = await fetch('/support_chat', {
+    method: 'POST',
+    headers: {'Content-Type':'application/json'},
+    body: JSON.stringify({utterance: text})
+  });
+  const data = await res.json();
+
+  // replace loading bubble text
+  loadingBubble.textContent = data.reply;
+  loadingBubble.classList.remove('loading');
+
+  if (data.ticket_id) {
+    document.getElementById('ticket').textContent = 'Ticket ID: ' + data.ticket_id + ' created (urgent)';
+  } else {
+    document.getElementById('ticket').textContent = '';
+  }
+  input.focus();
+}
+
+function onSend() {
+  const t = input.value.trim();
+  if (!t) return;
+  sendText(t);
+}
+
+// Support pressing Enter
+input.addEventListener("keyup", function(event) {
+  if (event.key === "Enter") {
+    onSend();
+  }
+});
+</script>
+</body>
+</html>

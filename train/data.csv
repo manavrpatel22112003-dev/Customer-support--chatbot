@@ -1,0 +1,201 @@
+intent,utterance,entities
+account_issue,I can't login to my account,ACC90751
+account_issue,My account got locked after too many attempts,ACC57565
+account_issue,Login keeps failing with my credentials,ACC70239
+account_issue,Why is my account suspended?,ACC62785
+account_issue,Unable to access my account since yesterday,ACC66430
+account_issue,I keep getting account not found error,ACC66560
+account_issue,My account is blocked,ACC96330
+account_issue,I can't sign in to my account,ACC96655
+account_issue,Account access denied,ACC13154
+account_issue,Why is my profile locked?,ACC66779
+account_issue,My account got disabled without reason,ACC48138
+account_issue,Login page not accepting my password,ACC17347
+account_issue,I see an error while logging in,ACC39323
+account_issue,Please unlock my account,ACC37339
+account_issue,I am locked out of my account,ACC32537
+account_issue,Can't open my account dashboard,ACC23010
+account_issue,My account is restricted,ACC62800
+account_issue,Account verification failed,ACC74415
+account_issue,I forgot my username and now I’m locked out,ACC91722
+account_issue,System says account already in use,ACC88775
+billing_issue,I was charged twice this month,INV-4858
+billing_issue,Wrong amount on my bill,INV-3472
+billing_issue,Extra charge on invoice 12345,INV-5409
+billing_issue,Billing error on my account,INV-6846
+billing_issue,Why was I billed incorrectly?,INV-2990
+billing_issue,Charge appears twice on my statement,INV-7436
+billing_issue,Unexpected payment taken,INV-9839
+billing_issue,Invoice shows wrong amount,INV-5945
+billing_issue,There is a duplicate charge,INV-2647
+billing_issue,Charged after cancellation,INV-9071
+billing_issue,Fee added without notice,INV-5993
+billing_issue,I don’t recognize this charge,INV-5132
+billing_issue,Why did my bill increase suddenly?,INV-1174
+billing_issue,Incorrect billing cycle applied,INV-6716
+billing_issue,Overcharged on my invoice,INV-6895
+billing_issue,Double payment request,INV-8085
+billing_issue,Invoice error detected,INV-2754
+billing_issue,Why did I get two bills?,INV-5709
+billing_issue,Unexpected service fee,INV-8653
+billing_issue,My bill shows extra charges,INV-6242
+technical_support,The app crashes on startup,E822
+technical_support,Getting error code E500,E485
+technical_support,Website not loading properly,E959
+technical_support,System freezes when I try to login,E726
+technical_support,Mobile app keeps closing,E893
+technical_support,Application error while saving,E550
+technical_support,Bug in the checkout process,E303
+technical_support,My screen shows error 404,E186
+technical_support,App stops responding frequently,E793
+technical_support,Update caused new bugs,E197
+technical_support,Software not working after install,E613
+technical_support,Unexpected error on dashboard,E942
+technical_support,The site gives error code 403,E756
+technical_support,My app is glitching,E769
+technical_support,Page not found error,E824
+technical_support,Error message keeps popping up,E130
+technical_support,My app don't update,E463
+technical_support,Program keeps crashing,E911
+technical_support,Technical error with payment gateway,E396
+technical_support,System bug prevents upload,E269
+service_outage,Is there a service outage today?,
+service_outage,Internet down in my area,
+service_outage,Website not accessible for everyone,
+service_outage,Service down right now,
+service_outage,System outage reported,
+service_outage,My connection is not working,
+service_outage,Network down since morning,
+service_outage,App servers unavailable,
+service_outage,Downtime issue ongoing,
+service_outage,Why is the service offline?,
+service_outage,Platform outage noticed,
+service_outage,My service is disrupted,
+service_outage,Unable to connect to server,
+service_outage,Is there downtime in New York?,
+service_outage,Outage confirmed in my area,
+service_outage,Why is the app not working for anyone?,
+service_outage,Server down error message,
+service_outage,Everyone is facing service outage,
+service_outage,Connection outage happening,
+service_outage,Full system downtime,
+subscription_change,I want to upgrade my plan,
+subscription_change,Please cancel my subscription,
+subscription_change,How do I change my subscription?,
+subscription_change,Switch me to premium plan,
+subscription_change,I want to downgrade my package,
+subscription_change,Cancel my membership,
+subscription_change,Upgrade to family plan,
+subscription_change,Stop my subscription renewal,
+subscription_change,Change billing plan,
+subscription_change,Switch account to business plan,
+subscription_change,Upgrade services please,
+subscription_change,Need to cancel trial,
+subscription_change,Switch subscription type,
+subscription_change,Change my plan to annual,
+subscription_change,I want to pause subscription,
+subscription_change,Cancel auto renewal,
+subscription_change,Move me to free plan,
+subscription_change,Upgrade to gold membership,
+subscription_change,Stop my recurring subscription,
+subscription_change,Modify my subscription plan,
+refund_request,I need a refund for my last order,INV-3294
+refund_request,Please refund invoice 98765,INV-3537
+refund_request,I want my money back,INV-6828
+refund_request,Refund the duplicate charge,INV-7687
+refund_request,How do I request a refund?,INV-3230
+refund_request,Return payment for wrong charge,INV-1621
+refund_request,Cancel and refund this service,INV-6717
+refund_request,Get me refund for transaction,INV-7348
+refund_request,Refund pending in my account,INV-2298
+refund_request,Why is my refund delayed?,INV-8843
+refund_request,Initiate my refund please,INV-9200
+refund_request,Refund my subscription fee,INV-3981
+refund_request,I want refund on invoice 34567,INV-5324
+refund_request,Refund not processed yet,INV-8242
+refund_request,Give me my refund back,INV-3568
+refund_request,Refund requested but not done,INV-1950
+refund_request,Refund my cancelled plan,INV-3258
+refund_request,Refund stuck in process,INV-1768
+refund_request,Money not returned yet,INV-4969
+refund_request,Refund transaction issue,INV-4020
+feedback,I love the new update,
+feedback,Great customer support,
+feedback,Awesome service experience,
+feedback,Very happy with the product,
+feedback,Thanks for the quick help,
+feedback,Good job team,
+feedback,Really satisfied with the support,
+feedback,The app works perfectly now,
+feedback,Excellent experience,
+feedback,Amazing improvements,
+feedback,Service is smooth and reliable,
+feedback,I appreciate the changes,
+feedback,Well done developers,
+feedback,Good response time,
+feedback,Helpful support agent,
+feedback,I like the user interface,
+feedback,Positive feedback for the team,
+feedback,Very useful features,
+feedback,Fantastic update,
+feedback,Overall great experience,
+complaint,Your support is terrible,
+complaint,Very disappointed with the service,
+complaint,This is unacceptable,
+complaint,Worst experience ever,
+complaint,Not happy with your support,
+complaint,Poor quality service,
+complaint,Extremely frustrated with the app,
+complaint,Customer service is useless,
+complaint,This issue keeps happening,
+complaint,Not satisfied at all,
+complaint,Terrible handling of my case,
+complaint,Why is your support so bad?,
+complaint,This app is the worst,
+complaint,Pathetic experience,
+complaint,Really disappointed with you,
+complaint,Horrible service,
+complaint,Unprofessional behavior,
+complaint,Worst customer experience,
+complaint,Never using this again,
+complaint,Strong complaint about your support,
+password_reset,I forgot my password,ACC27367
+password_reset,Reset my password please,ACC21169
+password_reset,Need password reset link,ACC48911
+password_reset,"Can't access account, need reset",ACC68314
+password_reset,Send me password reset email,ACC68172
+password_reset,I want to reset login credentials,ACC16729
+password_reset,Please reset my password,ACC37935
+password_reset,"Password not working, reset needed",ACC70062
+password_reset,Forgot login details,ACC23107
+password_reset,Need help with password reset,ACC37986
+password_reset,Password reset request,ACC42213
+password_reset,Reset account password,ACC50485
+password_reset,I can't remember my password,ACC23639
+password_reset,Provide reset instructions,ACC19924
+password_reset,Recover my password,ACC53207
+password_reset,Assist with password reset,ACC22249
+password_reset,Send password reset instructions,ACC85624
+password_reset,Forgotten password issue,ACC27827
+password_reset,Password recovery request,ACC63052
+password_reset,Password reset link expired,ACC76213
+escalate_urgent,I need to talk to a human,
+escalate_urgent,Please escalate this issue,
+escalate_urgent,"This is urgent, I need help now",
+escalate_urgent,Connect me to an agent,
+escalate_urgent,Escalate to supervisor,
+escalate_urgent,Need immediate assistance,
+escalate_urgent,Talk to a manager,
+escalate_urgent,Escalate this ticket,
+escalate_urgent,I want human support,
+escalate_urgent,This requires urgent attention,
+escalate_urgent,Emergency help needed,
+escalate_urgent,Transfer to live agent,
+escalate_urgent,I want to speak with someone now,
+escalate_urgent,This is very critical,
+escalate_urgent,Escalate issue immediately,
+escalate_urgent,Human support required,
+escalate_urgent,Escalate to higher level,
+escalate_urgent,Critical problem needs escalation,
+escalate_urgent,Forward this to a person,
+escalate_urgent,Need urgent resolution,

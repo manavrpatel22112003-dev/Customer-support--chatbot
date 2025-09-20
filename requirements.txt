@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn==1.5.1
+joblib
+fastapi
+pydantic
+sqlalchemy
+psycopg2-binary
+regex
+python-dotenv
+streamlit
+matplotlib
